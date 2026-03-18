@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para ti ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 20px;
+    }
+
+    button {
+      background-color: #ff4d6d;
+      border: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff1e4d;
+    }
+
+    #sorpresa {
+      display: none;
+      margin-top: 20px;
+      font-size: 22px;
+      color: #fff;
+      animation: aparecer 1s ease-in-out;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Para ti 💕</h1>
+  <p>Eres lo mejor que me ha pasado</p>
+
+  <button onclick="mostrarSorpresa()">Haz clic aquí 💌</button>
+
+  <div id="sorpresa">
+    Te amo muchísimo ❤️✨
+  </div>
+
+  <script>
+    function mostrarSorpresa() {
+      document.getElementById("sorpresa").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
